@@ -15,6 +15,27 @@
   },
   "items": [
     {
+      "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/113WACT1B",
+      "description": "South Devon coast from Start Point to Dawlish Warren",
+      "eaAreaName": "Devon, Cornwall and the Isles of Scilly",
+      "eaRegionName": "No longer used",
+      "floodArea": {
+        "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/113WACT1B",
+        "county": "Devon, Torbay",
+        "notation": "113WACT1B",
+        "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/113WACT1B/polygon",
+        "riverOrSea": "South Devon Coast"
+      },
+      "floodAreaID": "113WACT1B",
+      "isTidal": true,
+      "message": "High tides, strong winds and large waves overnight may lead to flooding. \nFlooding is possible 3 hours either side of high tide on Thursday evening. \nAreas particularly at risk include Torbay, Teignmouth, Beesands, Torcross, Slapton and Dawlish.\n\nThe high tide at Teignmouth on Thursday is at 11:30PM, times of high water will vary along the coast.  Forecast total high tide level is 1.4mAOD, which is 0.5 metres above tide table level.  Force 5 SW winds and offshore wave heights of 3m are forecast over the high tide.\n\nCoastal conditions should ease for Friday morning's high tide. \nWe are closely monitoring the situation . \nExposed coastal areas may be hazardous due to strong winds and large waves.   \nThis message will be updated by 5:00PM on Friday 18 December or as the situation changes.\n",
+      "severity": "Flood alert",
+      "severityLevel": 3,
+      "timeMessageChanged": "2026-12-17T15:53:00",
+      "timeRaised": "2026-12-17T15:53:36",
+      "timeSeverityChanged": "2026-12-17T15:53:00"
+    },
+    {
       "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/062WAF28UpColne",
       "description": "Upper River Colne and Radlett Brook",
       "eaAreaName": "Hertfordshire and North London",
@@ -70,12 +91,33 @@
       },
       "floodAreaID": "031WAF114",
       "isTidal": false,
-      "message": "Flooding is possible today, Wednesday 16 December . Flooding may affect low lying land and roads adjacent to the river from the Welsh border at Llawnt to Shrawardine near Shrewsbury. Other locations that may be affected include Llanymynech, Maesbrook and Melverley. Roads between Maesbrook, Melverley and Pentre start to flood. We are closely monitoring the situation . Take care and avoid walking, cycling or driving through flood water. This message will be updated by 11:00AM on Thursday 17 December or as the situation changes.\n",
+      "message": "There is no longer a threat of flooding, though standing water and debris may still remain.\nFurther rainfall is forecast but no further flooding is expected.  \nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take care on waterside roads and footpaths and don't put yourself in unnecessary danger.  \n",
+      "severity": "Warning no longer in force",
+      "severityLevel": 4,
+      "timeMessageChanged": "2026-12-17T10:58:00",
+      "timeRaised": "2026-12-17T10:58:13",
+      "timeSeverityChanged": "2026-12-17T10:58:00"
+    },
+    {
+      "@id": "http://environment.data.gov.uk/flood-monitoring/id/floods/011WAFDU",
+      "description": "Rivers Duddon, Crake and Mill Beck",
+      "eaAreaName": "Cumbria and Lancashire",
+      "eaRegionName": "No longer used",
+      "floodArea": {
+        "@id": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WAFDU",
+        "county": "Cumberland, Westmorland and Furness",
+        "notation": "011WAFDU",
+        "polygon": "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/011WAFDU/polygon",
+        "riverOrSea": "River Duddon, River Crake, Mill Beck"
+      },
+      "floodAreaID": "011WAFDU",
+      "isTidal": false,
+      "message": "Rising river levels overnight may lead to flooding.\nFlooding is possible on Friday 18 December from 1:30 AM.\nLocations most affected will be low lying land and roads near the rivers Duddon, Crake, Mill Beck and other watercourses from Coniston to Barrow-in-Furness including low lying areas around Ulpha, Duddon Bridge, Broughton in Furness, Kirkby-in-Furness, Dalton in Furness and Ulverston.\nWe are monitoring rainfall and river levels .\nTake care and avoid walking, cycling or driving through flood water. \nThis message will be updated by 10:00AM on Friday 18 December or as the situation changes.\n",
       "severity": "Flood alert",
       "severityLevel": 3,
-      "timeMessageChanged": "2026-12-16T12:42:00",
-      "timeRaised": "2026-12-16T12:42:43",
-      "timeSeverityChanged": "2026-12-15T16:06:00"
+      "timeMessageChanged": "2026-12-17T16:11:00",
+      "timeRaised": "2026-12-17T16:11:32",
+      "timeSeverityChanged": "2026-12-17T16:11:00"
     }
   ]
 }
